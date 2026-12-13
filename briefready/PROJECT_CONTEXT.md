@@ -9,6 +9,7 @@
 ## 1. Project Overview
 **BriefReady** is a browser-only static web application that turns one pasted project request into an editable, source-linked project brief. Every extracted point is labeled **Confirmed**, **Unclear**, or **Missing**, and the tool never presents an assumption as a fact. It is built for **freelancers** and **small teams** (2–15 people) who receive vague project requests via chat or email and have no formal intake process.
 
+
 ### Core Principles
 - **One request in, one honest brief out.**
 - **Zero hallucination / zero gap-filling:** Unstated details remain marked `Missing` or `To be confirmed`.
