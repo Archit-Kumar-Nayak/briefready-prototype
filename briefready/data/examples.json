@@ -1,0 +1,17 @@
+[
+  {
+    "id": "example-1",
+    "title": "Vague website request",
+    "text": "Build a modern website quickly."
+  },
+  {
+    "id": "example-2",
+    "title": "Photography portfolio",
+    "text": "I need a portfolio site for my photography business with a gallery, an about page and a contact form. Clean look, live by 15 January. I'll send the photos."
+  },
+  {
+    "id": "example-3",
+    "title": "Startup booking app",
+    "text": "Our startup needs a simple mobile app so customers can book appointments and pay online. Launch ASAP, budget around 2 lakh rupees. Our founder will approve designs."
+  }
+]

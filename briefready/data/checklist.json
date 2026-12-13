@@ -1,0 +1,72 @@
+[
+  {
+    "id": "deliverable_type",
+    "label": "Deliverable type",
+    "section": "Scope and Deliverables",
+    "blocking": true,
+    "question": "What exact deliverable do you need (for example, a website, mobile app, or landing page)?"
+  },
+  {
+    "id": "pages_or_screens",
+    "label": "Pages or screens",
+    "section": "Scope and Deliverables",
+    "blocking": true,
+    "question": "How many pages or screens do you need, and what are they?"
+  },
+  {
+    "id": "features",
+    "label": "Features and function",
+    "section": "Scope and Deliverables",
+    "blocking": true,
+    "question": "What key features or actions must it support (for example, contact form, booking, or payments)?"
+  },
+  {
+    "id": "content_provider",
+    "label": "Content provider",
+    "section": "Roles and Responsibilities",
+    "blocking": true,
+    "question": "Who will provide the text, images, and other content?"
+  },
+  {
+    "id": "deadline",
+    "label": "Deadline",
+    "section": "Timeline and Constraints",
+    "blocking": true,
+    "question": "What is your target launch date or deadline?"
+  },
+  {
+    "id": "budget",
+    "label": "Budget",
+    "section": "Timeline and Constraints",
+    "blocking": true,
+    "question": "What is your budget range for this project?"
+  },
+  {
+    "id": "design_direction",
+    "label": "Design direction",
+    "section": "Project Goals",
+    "blocking": false,
+    "question": "Do you have brand guidelines, reference sites, or a specific visual style in mind?"
+  },
+  {
+    "id": "devices_or_platform",
+    "label": "Devices or platform",
+    "section": "Scope and Deliverables",
+    "blocking": false,
+    "question": "Which devices or platforms must this support (for example, desktop, mobile web, iOS, or Android)?"
+  },
+  {
+    "id": "decision_maker",
+    "label": "Decision-maker",
+    "section": "Roles and Responsibilities",
+    "blocking": false,
+    "question": "Who will review and approve the work?"
+  },
+  {
+    "id": "definition_of_done",
+    "label": "Definition of done",
+    "section": "Project Goals",
+    "blocking": false,
+    "question": "What needs to be true for you to consider this project complete and ready to launch?"
+  }
+]

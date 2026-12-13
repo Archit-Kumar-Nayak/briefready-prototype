@@ -1,0 +1,38 @@
+[
+  {
+    "term": "modern",
+    "checklistId": "design_direction",
+    "risk": "Subjective style term that means different things to different people.",
+    "question": "What does 'modern' mean to you—do you have 2 or 3 reference sites you like?"
+  },
+  {
+    "term": "clean",
+    "checklistId": "design_direction",
+    "risk": "Subjective visual term without concrete layout or typography direction.",
+    "question": "Can you share 1 or 2 examples of the 'clean' look you want?"
+  },
+  {
+    "term": "simple",
+    "checklistId": "pages_or_screens",
+    "risk": "Often hides complex requirements like accounts, payments, or admin tools.",
+    "question": "Which exact screens or pages are included in 'simple', and what can wait for later?"
+  },
+  {
+    "term": "quickly",
+    "checklistId": "deadline",
+    "risk": "Unbounded timeline that can cause missed expectations.",
+    "question": "What does 'quickly' mean in days or weeks—do you have a specific target date?"
+  },
+  {
+    "term": "asap",
+    "checklistId": "deadline",
+    "risk": "Urgent but imprecise; gives no firm launch date.",
+    "question": "What is the exact date you need this live?"
+  },
+  {
+    "term": "around",
+    "checklistId": "budget",
+    "risk": "Approximate figure without a clear upper limit.",
+    "question": "Is that budget a firm cap, or is there flexibility if scope changes?"
+  }
+]

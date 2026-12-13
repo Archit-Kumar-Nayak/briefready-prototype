@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>BriefReady — Honest Project Briefs</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="brand">
+        <span class="brand-mark" aria-hidden="true">BR</span>
+        <div>
+          <h1>BRIEFREADY</h1>
+          <p class="tagline">HONEST BRIEFING WORKSPACE</p>
+        </div>
+      </div>
+      <div class="header-controls">
+        <label for="theme-select" class="sr-only">Color theme</label>
+        <select id="theme-select" class="preset-select" aria-label="Color theme">
+          <option value="system">System</option>
+          <option value="dark">Dark</option>
+          <option value="light">Light</option>
+        </select>
+        <div class="mode-switch" role="group" aria-label="Workspace mode">
+          <button type="button" class="mode-btn is-active" data-mode="freelancer" aria-pressed="true">
+            Freelancer
+          </button>
+          <button type="button" class="mode-btn" data-mode="team" aria-pressed="false">
+            Team
+          </button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <section class="hero" aria-labelledby="hero-heading">
+    <div class="container hero-inner">
+      <p class="eyebrow"><span class="status-dot" aria-hidden="true"></span>BROWSER-ONLY · ZERO BACKEND</p>
+      <h2 id="hero-heading" class="hero-title">ONE REQUEST IN.<br>ONE HONEST BRIEF OUT.</h2>
+      <p class="hero-sub">
+        Turn vague client messages into editable, source-linked briefs. Every point is marked
+        Confirmed, Unclear, or Missing—never guessed.
+      </p>
+      <div class="hero-actions">
+        <a href="#workspace" class="btn btn-primary btn-pill">Start Reviewing ↓</a>
+      </div>
+    </div>
+  </section>
+
+  <div class="privacy-banner" role="note" aria-label="Privacy notice">
+    <div class="container">
+      <p>Your request is processed in your browser. Nothing you paste is sent to our servers. Nothing is saved after you close the page.</p>
+    </div>
+  </div>
+
+  <main id="workspace" class="container workspace">
+    <section class="panel panel-input" aria-labelledby="input-heading">
+      <div class="panel-header">
+        <h2 id="input-heading">01 · Client Request</h2>
+        <label for="preset-select" class="sr-only">Project type preset</label>
+        <select id="preset-select" class="preset-select" aria-label="Project type preset">
+          <option value="general">General Web</option>
+          <option value="mobile">Mobile App</option>
+          <option value="ecommerce">E-commerce</option>
+        </select>
+      </div>
+      <label for="request-input" class="sr-only">Paste client request</label>
+      <textarea
+        id="request-input"
+        rows="10"
+        placeholder="Paste one client request (email, chat message, or DM)..."
+      ></textarea>
+      <div class="actions">
+        <button type="button" id="analyse-btn" class="btn btn-primary btn-pill">Analyse Request</button>
+        <button type="button" id="clear-btn" class="btn btn-secondary btn-pill">Clear</button>
+      </div>
+      <div class="examples-bar" aria-label="Example requests">
+        <span class="examples-label">Try an example:</span>
+        <div id="examples-list" class="examples-list"></div>
+      </div>
+      <div id="source-view" class="source-view" aria-live="polite" hidden>
+        <h3>Original Text</h3>
+        <div id="source-text" class="source-text"></div>
+      </div>
+    </section>
+
+    <section class="panel panel-output" aria-labelledby="output-heading">
+      <div class="panel-header">
+        <h2 id="output-heading">02 · Brief Review</h2>
+        <span id="readiness-badge" class="readiness-badge" aria-live="polite" title="Measures checklist completeness, not request quality">Readiness: —</span>
+      </div>
+      <div id="review-placeholder" class="empty-state">
+        <p>Paste a client request on the left and click <strong>Analyse Request</strong> to see what is Confirmed, Unclear, or Missing.</p>
+      </div>
+      <div id="review-summary" class="review-summary" hidden></div>
+      <div id="review-list" class="review-list" hidden></div>
+
+      <div id="brief-container" class="brief-container" hidden>
+        <h3>03 · Editable Brief</h3>
+        <div id="brief-sections" class="brief-sections"></div>
+
+        <div id="team-meta" class="brief-section" hidden>
+          <h4>Team Sign-off</h4>
+          <div class="brief-field">
+            <label for="team-owner">Decision owner</label>
+            <input type="text" id="team-owner" placeholder="Name or role">
+          </div>
+          <div class="brief-field">
+            <label for="team-approver">Approved by</label>
+            <input type="text" id="team-approver" placeholder="Client or lead name">
+          </div>
+          <div class="brief-field">
+            <label for="team-signoff">Sign-off status</label>
+            <select id="team-signoff">
+              <option value="Pending">Pending</option>
+              <option value="Approved">Approved</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="export-actions">
+          <button type="button" id="copy-brief-btn" class="btn btn-secondary btn-pill">Copy Brief</button>
+          <button type="button" id="download-md-btn" class="btn btn-secondary btn-pill">Download .md</button>
+          <button type="button" id="download-txt-btn" class="btn btn-secondary btn-pill">Download .txt</button>
+          <button type="button" id="print-brief-btn" class="btn btn-secondary btn-pill">Print / Save as PDF</button>
+        </div>
+      </div>
+
+      <div id="questions-container" class="questions-container" hidden>
+        <div class="panel-header">
+          <h3>Ready-to-Send Questions</h3>
+          <button type="button" id="copy-msg-btn" class="btn btn-secondary btn-pill">Copy Message</button>
+        </div>
+        <textarea id="client-message" rows="8" readonly></textarea>
+      </div>
+
+      <div id="reply-container" class="reply-container" hidden>
+        <h3>04 · Client Reply Update</h3>
+        <label for="reply-input" class="sr-only">Paste client reply</label>
+        <textarea id="reply-input" rows="4" placeholder="Paste the client's reply here to update the brief..."></textarea>
+        <div class="actions">
+          <button type="button" id="apply-reply-btn" class="btn btn-primary btn-pill">Update Brief</button>
+        </div>
+        <p id="reply-status" class="reply-status" aria-live="polite"></p>
+        <div id="manual-assign-box" class="manual-assign-box" hidden>
+          <label for="manual-assign-select">Assign reply to an open item:</label>
+          <div class="manual-assign-row">
+            <select id="manual-assign-select"></select>
+            <button type="button" id="manual-assign-btn" class="btn btn-secondary btn-pill">Assign</button>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>Rules-based extraction catches common patterns and may miss unusual wording. Every item is editable.</p>
+      <span class="footer-meta">BRIEFREADY · IN-MEMORY SESSION</span>
+    </div>
+  </footer>
+
+  <script type="module" src="src/app.js"></script>
+</body>
+</html>
