@@ -3,6 +3,11 @@
 
 Browser-only static web application that turns one pasted client request into an editable, source-linked project brief. Every extracted point is labeled **Confirmed**, **Unclear**, or **Missing**—never guessed.
 
+## Links
+
+- **Live Demo:** https://briefready-prototype.netlify.app
+- **Source Code:** https://github.com/Archit-Kumar-Nayak/briefready-prototype
+
 ## Running Locally
 
 Because BriefReady uses ES modules (`type="module"`) and `fetch('./data/...')`, opening `index.html` directly via `file://` will be blocked by browser CORS rules. Serve the folder over HTTP instead:
